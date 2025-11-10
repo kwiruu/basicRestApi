@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "9m2ESr51wPrPZxzRnZnwcivbh/UX8lSPFNLuaalCtwk=",
+  "Source": "basicRestApi",
+  "BasePath": "_content/basicRestApi",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}
